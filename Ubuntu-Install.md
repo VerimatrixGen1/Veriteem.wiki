@@ -22,7 +22,7 @@ To run the program configure and start the services, enter the following into a 
 
 You will be prompted for the directory in which you want your Veriteem node created:
 
-**What directory should Veriteem reside in? [/home/ubuntu/Veriteem] : **
+**What directory should Veriteem reside in? [/home/ubuntu/Veriteem] :**
 
 This is the directory where the ledger configuration and optionally the ledger data will be kept. If you are going to keep the configuration and database files together, 
 enter a location where there is adequate storage.  The current directory is displayed/selected by default.
@@ -31,7 +31,7 @@ enter a location where there is adequate storage.  The current directory is disp
 
 In this next step you are asked if you want to use Generic Defaults to configure the ledger.  If this is the first time you are creating the node, select Y.  If you have created a ledger at this location in the past, you can use the defined configuration values already specified by entering "N" to this request.
 
-**BootNode [enode://09499761.....@34.199.143.211:60303] : **
+**BootNode [enode://09499761.....@34.199.143.211:60303] :**
 
 The BootNode is a service that aids nodes running the ledger technology to find each other. By default the BootNode identifier for the Veriteem Ledger bootnode server is displayed.  This is a publicly accessible server that provides lookup services for the Ethereum blockchain the Veriteem Ledger Technology service runs on. You are free to configure a BootNode independently, which is advisable for test environments.  
 
