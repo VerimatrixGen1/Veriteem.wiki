@@ -27,23 +27,23 @@ You will be prompted for the directory in which you want your Veriteem node crea
 This is the directory where the ledger configuration and optionally the ledger data will be kept. If you are going to keep the configuration and database files together, 
 enter a location where there is adequate storage.  The current directory is displayed/selected by default.
 
-*** Use Generic Defaults? [Y] :**
+** Use Generic Defaults? [Y] :**
 
 In this next step you are asked if you want to use Generic Defaults to configure the ledger.  If this is the first time you are creating the node, select Y.  If you have created a ledger at this location in the past, you can use the defined configuration values already specified by entering "N" to this request.
 
-*** BootNode [enode://09499761.....@34.199.143.211:60303] :**
+** BootNode [enode://09499761.....@34.199.143.211:60303] :**
 
 The BootNode is a service that aids nodes running the ledger technology to find each other. By default the BootNode identifier for the Veriteem Ledger bootnode server is displayed.  This is a publicly accessible server that provides lookup services for the Ethereum blockchain the Veriteem Ledger Technology service runs on. You are free to configure a BootNode independently, which is advisable for test environments.  
 
 Refer to Ethereum documentation for the details of setting up a bootnode.
 
 
-*** GethData Dir [/home/ubuntu/ComplianceLedger/GethData]:**
+** GethData Dir [/home/ubuntu/ComplianceLedger/GethData]:**
 
 Next you are prompted for the GethData Directory, which is the directory where the Ledger Database files and the logfiles are stored.  You can select the default shown or enter a directory of your choice.  This should be a location with adequate space to hold the ledger database files.
 
 
-*** Keystore Dir [/home/ubuntu/ComplianceLedger/KeyFile]:**
+** Keystore Dir [/home/ubuntu/ComplianceLedger/KeyFile]:**
 
 The Keystore directory is the location where you Ethereum Wallet is located, or can be the directory where you load the ethereum account files that are used for
 authorizations on accessing data in the ledger.
