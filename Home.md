@@ -5,14 +5,14 @@ Table of contents
    * [Overview](https://github.com/VerimatrixGen1/Veriteem/wiki#overview)
    * [Access Control](https://github.com/VerimatrixGen1/Veriteem/wiki#access-control)
    * [Installation](#usage)
-      * [Ubuntu](https://github.com/VerimatrixGen1/ComplianceLedger/wiki/Ubuntu-Install)
-      * [MacOS](https://github.com/VerimatrixGen1/ComplianceLedger/wiki/MacOS-Install)
-      * [Windows](https://github.com/VerimatrixGen1/ComplianceLedger/wiki/Windows-Install)
+      * [Ubuntu](https://github.com/VerimatrixGen1/Veriteem/wiki/Ubuntu-Install)
+      * [MacOS](https://github.com/VerimatrixGen1/Veriteem/wiki/MacOS-Install)
+      * [Windows](https://github.com/VerimatrixGen1/Veriteem/wiki/Windows-Install)
    * [User Interface](#usage)
       * [ZigBee User](https://github.com/VerimatrixGen1/Veriteem/wiki/ZigBee-User)
       * [Device Manufacturer](#local-files)
       * [Compliance Organization](#remote-files)
-      * [Ledger Guardian](https://github.com/VerimatrixGen1/ComplianceLedger/wiki/Ledger-Guardian)
+      * [Ledger Guardian](https://github.com/VerimatrixGen1/Veriteem/wiki/Ledger-Guardian)
 <!--te-->
 
 
