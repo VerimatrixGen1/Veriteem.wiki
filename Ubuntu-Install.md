@@ -18,11 +18,11 @@ This is done with the VeriteemConfig.py program.  This program will setup up the
 
 To run the program configure and start the services, enter the following into a terminal prompt on your Ubuntu server:
 
-*** VeriteemConfig.py -t**
+**VeriteemConfig.py -t**
 
 You will be prompted for the directory in which you want your Veriteem node created:
 
-***  What directory should Veriteem reside in? [/home/ubuntu/Veriteem] : **
+**  What directory should Veriteem reside in? [/home/ubuntu/Veriteem] : **
 
 This is the directory where the ledger configuration and optionally the ledger data will be kept. If you are going to keep the configuration and database files together, 
 enter a location where there is adequate storage.  The current directory is displayed/selected by default.
