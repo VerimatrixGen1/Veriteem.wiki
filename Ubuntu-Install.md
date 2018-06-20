@@ -53,7 +53,7 @@ authorizations on accessing data in the ledger.
 Next you will be prompted for whether you want to create an account, or use an existing one.  If you select to use a new account, you will provide a password, and you need to store this password in a safe place to use the account.  If you select to use an Other account, enter the account number, and you will be queried for the password for this account.
 
 
-# Attach to Geth and verify operation
+# Attach to ledger and verify operation
 * VeriteemAttach.py
 * `admin.peers.length`
 * * return value should be greater than 0
