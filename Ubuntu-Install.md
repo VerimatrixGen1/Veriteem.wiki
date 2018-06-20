@@ -1,107 +1,60 @@
 # Install Veriteem Python Package
-The Veriteem Ledger techology solution is distributed as a python package, and is installed with pip3.  pip3 is included in the Python3 distribution installed
-on the Ubuntu system.  Python3 is installed by default on Ubuntu 17.10.  If you are using an earlier version of Ubuntu, google "install python3 Ubuntu" to find installation
+The Veriteem Ledger techology solution is distributed as a python package, and is installed with pip3.  
+pip3 is included in the Python3 distribution installed on the Ubuntu system.  Python3 is installed by default on Ubuntu 17.10.  If you are using an earlier version of Ubuntu, google "install python3 Ubuntu" to find installation
 instructions for the various version of Ubuntu.
 
 As in all python packages if you use "su pip3 install veriteem", the veriteem python package will be installed in /usr/local/lib/python3.X/dist-packages/veriteem.
+
 If you use "pip3 install veriteem", the package will be installed in your home directory/.local/lib/python3.X/sitepackages/veriteem.
 
 When using "su pip3 install ..." you are installing the package for all users of the system.  Without the "su" option you are installing for your login account's use.
 
-Using the "su" option requires that your account has adminstrator privileges, or that you know the root password to the server.
+Using the "su" option requires that your account has administrator privileges, or that you know the root password to the server.
 
 
 # Configuring the Veriteem Ledger system
 After installing Veriteem on your system, you must create the Veriteem Ledger node that will run the distributed ledger blockchain application.
-This is done with the VeriteemConfig.py program.  This program will setup up the node instance data needed by the Ethereum blockchain and start the miner
-application that synchronizes with the ledger blockchain and provides your service with access to the ledger's data.
+This is done with the VeriteemConfig.py program.  This program will setup up the node instance data needed by the Ethereum blockchain and start the miner application that synchronizes with the ledger blockchain and provides your service with access to the ledger's data.
 
 To run the program configure and start the services, enter the following into a terminal prompt on your Ubuntu server:
 
-* VeriteemConfig.py -t
+**VeriteemConfig.py -t**
 
 You will be prompted for the directory in which you want your Veriteem node created:
 
-*  What directory should Veriteem reside in? [/home/ubuntu/Veriteem] : 
+**What directory should Veriteem reside in? [/home/ubuntu/Veriteem] :**
 
 This is the directory where the ledger configuration and optionally the ledger data will be kept. If you are going to keep the configuration and database files together, 
 enter a location where there is adequate storage.  The current directory is displayed/selected by default.
 
-Next you will be promted if you want to use Generic Defaults to configure the ledger.  If this is the first time you are creating the node, select Y.  If you have
-created a ledger at this location in the past, you can use the defined configuration values already specified by not selecting the Generic Defaults.
+**Use Generic Defaults? [Y] :**
 
-* Use Generic Defaults? [Y] :
+In this next step you are asked if you want to use Generic Defaults to configure the ledger.  If this is the first time you are creating the node, select Y.  If you have created a ledger at this location in the past, you can use the defined configuration values already specified by entering "N" to this request.
 
+**BootNode [enode://09499761.....@34.199.143.211:60303] :**
 
-Next you will be prompted for the BootNode to use. The BootNode is a service that aids nodes running the ledger technology to find each other.
-By default the BootNode identifier for the Veriteem Ledger bootnode server is displayed.  This is a publically accessible server that provides peer lookups for the
-Ethereum blockchain the Veriteem Ledger Technology service uses. You are free to configure a BootNode independently, which is advisable for test environments.  
+The BootNode is a service that aids nodes running the ledger technology to find each other. By default the BootNode identifier for the Veriteem Ledger bootnode server is displayed.  This is a publicly accessible server that provides lookup services for the Ethereum blockchain the Veriteem Ledger Technology service runs on. You are free to configure a BootNode independently, which is advisable for test environments.  
 
 Refer to Ethereum documentation for the details of setting up a bootnode.
 
-* BootNode [enode://09499761.....@34.199.143.211:60303] :
 
-Next you are prompted for the GethData Directory, which is the directory where the Ledger Database files and the logfiles are stored.  You can select the default
-shown or enter a directory of your choice.  This should be a location with adequate space to hold the ledger database files.
+**GethData Dir [/home/ubuntu/ComplianceLedger/GethData]:**
 
-* GethData Dir [/home/ubuntu/ComplianceLedger/GethData]:
+Next you are prompted for the GethData Directory, which is the directory where the Ledger Database files and the logfiles are stored.  You can select the default shown or enter a directory of your choice.  This should be a location with adequate space to hold the ledger database files.
 
+
+**Keystore Dir [/home/ubuntu/ComplianceLedger/KeyFile]:**
 
 The Keystore directory is the location where you Ethereum Wallet is located, or can be the directory where you load the ethereum account files that are used for
 authorizations on accessing data in the ledger.
 
-* Keystore Dir [/home/ubuntu/ComplianceLedger/KeyFile]:
+**Use (N)ew, or (O)ther Account ? [N] :**
+
+Next you will be prompted for whether you want to create an account, or use an existing one.  If you select to use a new account, you will provide a password, and you need to store this password in a safe place to use the account.  If you select to use an Other account, enter the account number, and you will be queried for the password for this account.
 
 
-Next you will be prompted for whether you want to create an account, or use an existing one.  If you select to use a new account, you will provide a password, and
-you need to store this password in a safe place to use the account.  If you select to use an Other account, enter the account number, and you will be queried for 
-the password for this account.
-
-
-# Build Compliance Geth
-* `mkdir Compliance`
-* `cd Compliance`
-* `git clone https://github.com/ethereum/go-ethereum.git`
-* `git clone https://github.com/VerimatrixGen1/ComplianceLedger.git`
-* `cd go-ethereum`
-* `cp ../ComplianceLedger/evm.go core/vm/evm.go`
-* `cp ../ComplianceLedger/udp.go p2p/discover/udp.go`
-* `make all`
-* `sudo cp build/bin/geth /usr/lib/go-1.9/bin/.`
-
-
-# User Chain Init
-* `cd ~/Compliance`
-* `mkdir KeyFile`
-* * Copy wallet if saved from importing from another instance.  Otherwise the LedgerConfig.py script will create an wallet file in this directory
-* `cd ~/Compliance/ComplianceLedger`
-* `python3 LedgerConfig.py`
-* * Use Generic Default (Y):
-* * * If the environment has already been sourced, then you can import the system settings instead of using the defaults.  For new installs, select Y.
-* * System Type
-* * * This allows for the selection of either Ethereum/Permissioned, Ethereum/Open, Quorum/Permissioned
-* * Blockchain Directory
-* * * This should be the absolute directory in which the blockchain repository has ben checked out.
-* * BootNode
-* * * This is the address of the boot node.  (Note the port numbers and verify that the miner has this port open)
-* * GethData Dir
-* * * Location of Geth Data.
-* * Keystore directory
-* * * This is the directory in which the InitGet script will copy the keyfiles into the Geth keystore folder.
-* * Create Account
-* * * Select Y if there are no keyfiles in the Keystore directory.  If the system has been previously set up, the current account in use is displayed, and you can use it or create a new one.  You will be prompted for a password, which you need to remember that will be associated with the created account
-* `python3 InitGeth.py`
-* `python3 StartMiner.py`
-
-# Install contract repositories
-* `cd ~/Compliance`
-* `git clone https://github.com/VerimatrixGen1/ZigBeeDeviceCompliance.git`
-* `git clone https://github.com/VerimatrixGen1/ModelInfo.git`
-* `git clone https://github.com/VerimatrixGen1/DeviceSecurity.git`
-
-# Attach to Geth and verify operation
-* `cd ~/Compliance/ComplianceLedger`
-* `python3 AttachGeth.py`
+# Attach to ledger and verify operation
+* VeriteemAttach.py
 * `admin.peers.length`
 * * return value should be greater than 0
 * `eth.coinbase`
