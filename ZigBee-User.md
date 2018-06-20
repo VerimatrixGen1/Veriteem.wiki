@@ -22,7 +22,7 @@ A ZigBee user is typically a network or ecosystem operator who is reading the Co
 
 The Compliance ID is based on the ZigBee Protocol, Manufacturer Name, SKU, Hardware Version, and Firmware version.  This information is combined into a JSON string, and hashed with KECCAK-256.  The ZigBee Compliance contract also provides a family tree, in which portions of the Compliance ID String may be removed to determine associated records (such as newer firmware versions).
 
-[[https://github.com/VerimatrixGen1/ComplianceLedger/blob/master/Wiki/Images/ComplianceTables.png]]
+[[https://github.com/VerimatrixGen1/Veriteem/blob/master/Wiki/Images/ComplianceTables.png]]
 
 # ZigBee Compliance Contract
 ## Compliance ID
@@ -39,7 +39,7 @@ The entry point into the Compliance Ledger is the Compliance ID, which is based 
 ###  Example <br>
 
 ```
-python3 AttachGeth.py
+VeriteemAttach.py -z
 loadScript("LoadZigBee.js")
 ZNMHF = '{"Cert":"ZigBee 3.0","Name":"Somfy","Sku":"1811682","HwVer":"0x01","FwVer":"0x01"}'
 ComplianceId = ZigBee.CalcComplianceId(ZNMHF)
@@ -61,7 +61,7 @@ The family tree contains the following levels and associated records:<br>
 
 ### Example
 ```
-python3 AttachGeth.py
+VeriteemAttach.py -z
 loadScript("LoadZigBee.js")
 Z = '{"Cert":"ZigBee 3.0"}'
 ZigBee.ReadFamily(Z)
