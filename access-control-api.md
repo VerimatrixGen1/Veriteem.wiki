@@ -9,116 +9,129 @@ Table of contents
   <!--te-->
 
 # Contract Management
-  function CreateContract(address ContractAddress) public
-## Read
+## CreateContract
  ### Description
+This function creates a contract, and is called by the EVM.  Only Guardians are allowed to create contracts.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContractAddress | Address of new contract |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
+
+### Example
+`AccessRights.CreateContract(ContractAddress,{from:Guardian1, gas: 4700000})`
+
+## WriteContractFunctionIndex
+ ### Description
+Write a function access group to a contract.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | Contract | Contract Address |
+| uint | FunctionIndex | Index into the Contract's function list |
+| address | FunctionAddress | Address of the function |
+| uint | AccessGroup | Group which is allowed access.  This field is 'ANDed' with the contributor's group, and must be non-zero if write access is allowed |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| NULL | NULL | NULL |
+
+### Example
+
+## ReadContractFunctionIndex
+ ### Description
+Read function limitations for a contract.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | Contract | Contract's address |
+| uint | FunctionIndex | Index into the function list |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | FunctionAddress | Address of the function |
+| uint | AccessGroup | Group value |
+
+### Example
+*** TBD ***
+
+## ReadContractFunctionAccessGroup
+ ### Description
+Returns the access group for the function within the contract.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address| Contract | Address of the contract |
+| address | FunctionAddress | Address of the function |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| bool | Match | True if the function is in the function list |
+| uint | AccessGroup | Group in which the function is part of |
 
 ### Example
 
 
-  function WriteContractFunctionIndex(address Contract, uint FunctionIndex, address FunctionAddress, uint AccessGroup) public
-## Read
+## ReadGuardianshipContract
  ### Description
+Return the contract being managed by the Guardian based on the index for the contract list.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | GuardianAddress | Address of Guardian |
+| uint | ListIndex | Index into the contract list |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| address | RetContractAddress | Contract address |
 
 ### Example
+*** TBD ***
 
-
-  function ReadContractFunctionIndex(address Contract, uint FunctionIndex) public constant returns (address FunctionAddress, uint AccessGroup)
-## Read
+  function WriteContractInfo() public
+## WriteContractInfo
  ### Description
+Allows a Guardian to write the Contracts access control information.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContractAddress | Address of contract |
+| string | Name | Name of Contract |
+| address | NewAddress | Address of updated contract |
+| bool | WriteValid | True when writing to the contract is allowed |
+| bool | GlobalReadValid | True when reading from the contract is allowed |
+| uint | State | TBD |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
-
-### Example
-
-
-  function ReadContractFunctionAccessGroup(address Contract, address FunctionAddress) public constant returns (bool Match, uint AccessGroup)
-## Read
- ### Description
-
-### Input Parameters
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | | |
-
-### Return Values
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | |  |
-
-### Example
-
-
-  function ReadGuardianshipContract(address GuardianAddress, uint ListIndex) public constant returns (address RetContractAddress)
-## Read
- ### Description
-
-### Input Parameters
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | | |
-
-### Return Values
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | |  |
-
-### Example
-
-
-  function WriteContractInfo(address ContractAddress, string Name, address NewAddress, bool WriteValid, bool GlobalReadValid, uint State) public
-## Read
- ### Description
-
-### Input Parameters
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | | |
-
-### Return Values
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
 
