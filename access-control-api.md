@@ -4,11 +4,35 @@ Table of contents
 <!--ts-->
 * [Contract Management](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#contract-management)
 * * [CreateContract](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#createcontract)
-
+* * [WriteContractFunctionIndex](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#writecontractfunctionindex)
+* * [ReadContractFunctionIndex](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readcontractfunctionindex)
+* * [ReadContractFunctionAccessGroup](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readcontractfunctionaccessgroup)
+* * [ReadGuardianshipContract](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readguardianshipcontract)
+* * [WriteContractInfo](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#writecontractinfo)
+* * [WriteContractSubGuardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#writecontractsubguardianship)
+* * [ReadContractSubGuardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readcontractsubguardianship)
+* * [ReadContractInfo](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readcontractinfo)
+* * [VerifyContractSubGuardianshipList](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#verifycontractsubguardianshipList)
+* * [VerifyContractAccess](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#verifycontractaccess)
 * [Contributor Management](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#contributor-management)
+* * [ReadGuardianshipContributor](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readguardianshipcontributor)
+* * [CreateContributor](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#createcontributor)
+* * [WriteContributor](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#writecontributor)
+* * [ReadContributor](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readcontributor)
+* * [DeleteContributor](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#deletecontributor)
+* * [UpdateContributorBlock](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#updatecontributorblock)
 * [Guardianship Voting](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#guardianship-voting)
+* * [GuardianshipVoteStats](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#guardianshipvotestats)
+* * [GuardianshipVote](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#guardianshipvote)
 * [Guardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#guardianship)
-  <!--te-->
+* * [InitGuardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#initguardianship)
+* * [WriteGuardianshipName](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#writeguardianshipname)
+* * [ReadGuardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readguardianship)
+* * [ReadGuardianshipIndex](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readguardianshipindex)
+* * [GuardianshipIndex](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#guardianshipindex)
+* * [ReadGuardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readguardianship)
+* * [WriteGuardian](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#writeguardian)
+<!--te-->
 
 # Contract Management
 ## CreateContract
@@ -550,22 +574,4 @@ Lets an administrator of a guardianship add another administrator.  An administr
 
 
 
-
-
-## Read
- ### Description
-
-### Input Parameters
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | | |
-
-### Return Values
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | |  |
-
-### Example
 
