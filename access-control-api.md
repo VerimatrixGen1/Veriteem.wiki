@@ -81,63 +81,81 @@ Table of contents
 
 
   function ReadGuardianship(address GuardianAddress) public constant returns (
-## Read
+## ReadGuardianship
  ### Description
+Read the Guardianship record for the address of one of the Guardian Administrators.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | GuardianAddress | Guardianship Administrator address |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| bool | Match | True if the address belongs to a Guardianship  |
+| uint | GuardianshipIndex | Guardianship index |
+| address | GuardianA | Guardian's address |
+| address | GuardianB | Guardian's address |
+| string | Name | Guardianship Name |
+| uint | ContractListLength | Number of contracts under the Guardianship control |
+| uint | ContributorListLength | Number of contributors under the Guardianship control |
+| address | AddVote | Current new Guardian the Guardianship is voting to add |
+| address | RemoveVote | Current existing Guardian the Guardianship is voting to remove. |
 
 ### Example
+`AccessRights.ReadGuardianship(AdminA)`
 
 
-  function ReadGuardianshipIndex(uint Index) public constant returns (
-## Read
+## ReadGuardianshipIndex
  ### Description
+Read the Guardianship record for the given index.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| uint | Index | Guardianship Index |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| address | GuardianA | Guardian's address |
+| address | GuardianB | Guardian's address |
+| string | Name | Guardianship Name |
+| uint | ContractListLength | Number of contracts under the Guardianship control |
+| uint | ContributorListLength | Number of contributors under the Guardianship control |
+| address | AddVote | Current new Guardian the Guardianship is voting to add |
+| address | RemoveVote | Current existing Guardian the Guardianship is voting to remove. |
 
 ### Example
+`AccessRights.ReadGuardianshipIndex(1)`
 
-
-  function GuardianshipIndex (address GuardianAddress) public constant returns (bool Match, uint Index)
-## Read
+## GuardianshipIndex
  ### Description
+Return the Guardianship index for a Guardian Administrator.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | GuardianAddress | Guardianship Administrator's address|
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| bool | Match | True if the address is found to be part of a Guardianship |
+| uint | Index | Guardianship index |
 
 ### Example
 
 ## WriteGuardian
- ### Lets an administrator of a guardianship add another administrator.  An administrator shall only be allowed to be part of a single guardianship/ 
+ ### Description
+Lets an administrator of a guardianship add another administrator.  An administrator shall only be allowed to be part of a single guardianship.
 
 ### Input Parameters
 
