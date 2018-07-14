@@ -10,35 +10,378 @@ Table of contents
 
 # Contract Management
   function WriteContractFunctionIndex(address Contract, uint FunctionIndex, address FunctionAddress, uint AccessGroup) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function ReadContractFunctionIndex(address Contract, uint FunctionIndex) public constant returns (address FunctionAddress, uint AccessGroup)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function ReadContractFunctionAccessGroup(address Contract, address FunctionAddress) public constant returns (bool Match, uint AccessGroup)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function ReadGuardianshipContract(address GuardianAddress, uint ListIndex) public constant returns (address RetContractAddress)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function WriteContractInfo(address ContractAddress, string Name, address NewAddress, bool WriteValid, bool GlobalReadValid, uint State) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function WriteContractSubGuardianship(address ContractAddress, address SubGuardianId, uint Index) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function ReadContractSubGuardianship(address ContractAddress, uint Index) public constant returns (uint SubGuardianship)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function ReadContractInfo(address ContractAddress) public constant returns (
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function CreateContract(address ContractAddress) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function VerifyContractSubGuardianshipList(address ContractId, uint Guardianship) public constant returns (bool Match)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function VerifyContractAccess(address ContractId, address FunctionAddress) public constant returns (bool ReadApproved, bool WriteApproved)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
 
 
 # Contributor Management
   function ReadGuardianshipContributor(address GuardianAddress, uint ListIndex) public constant returns (address RetContributorAddress)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function CreateContributor(address ContributorAddress, string Name, uint Limit, uint AccessGroup) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function WriteContributor(address ContributorAddress, string Name, uint Limit, uint AccessGroup) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function ReadContributor(address ContributorAddress) public constant returns (
             uint Guardianship, 
             string Name, 
             uint Limit, 
             uint LastBlockNumber, 
             uint AccessGroup)
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function DeleteContributor(address ContributorAddress) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function UpdateContributorBlock() public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
 
 
 # Guardianship Voting
-  function GuardianshipVoteStats(address NewGuardian) public constant returns (uint AddAgreeCount, uint AddDisagreeCount, uint RemoveAgreeCount, uint RemoveDisagreeCount)
-  function GuardianshipVote(address VoteId, bool AddVote) public
+## GuardianshipVoteStats
+ ### Description
+Returns the statistics for the add and remove votes.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | NewGuardian | Address of Guardian to add or remove |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| uint | AddAgreeCount | Number of votes to Add |
+| uint | AddDisagreeCount | Number of votes against the Add |
+| uint | RemoveAgreeCount | Number of votes to Remove |
+| uint | RemoveDisagreeCount | Number of votes against the removal |
+
+### Example
+`AccessRights.GuardianshipVoteStats(AdminA)`
+
+## GuardianshipVote
+ ### Description
+Function used for a Guardian to vote for the addition or removal of another Guardian.  The majority vote is checked at the end of each vote, and once a majority has approved the addition or removal, the Guardianship is updated.  It should be noted that the votes are not cleared.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | VoteId | New Guardian's address to add, or existing Guardian's address to remove |
+| bool | AddVote | True if the vote is to add, False if the vote is to remove |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| NULL | NULL | NULL |
+
+### Example
+
 
 
 # Guardianship
