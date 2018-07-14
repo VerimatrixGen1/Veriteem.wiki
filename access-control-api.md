@@ -9,6 +9,25 @@ Table of contents
   <!--te-->
 
 # Contract Management
+  function CreateContract(address ContractAddress) public
+## Read
+ ### Description
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | | |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| | |  |
+
+### Example
+
+
   function WriteContractFunctionIndex(address Contract, uint FunctionIndex, address FunctionAddress, uint AccessGroup) public
 ## Read
  ### Description
@@ -104,158 +123,154 @@ Table of contents
 ### Example
 
 
-  function WriteContractSubGuardianship(address ContractAddress, address SubGuardianId, uint Index) public
-## Read
+## WriteContractSubGuardianship
  ### Description
+Allows a Guardian to write a sub-guardian to a contract.  This extends the contracts write access to the sub-guardian's contributors.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContractAddress | Address of contract |
+| address | SubGuardianId | Address of SubGuardian |
+| uint | Index | Index of the sub-guardian list |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
 
 
-  function ReadContractSubGuardianship(address ContractAddress, uint Index) public constant returns (uint SubGuardianship)
-## Read
+## ReadContractSubGuardianship
  ### Description
+Returns the SubGuardianship index for the current contract's sub-guardianship list.
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | ContractAddress | Contract's address |
+| uint | Index | Index into the sub-guardianship list |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| uint | SubGuardianshipIndex | Index of Sub-Guardianship |
+
+### Example
+
+
+## ReadContractInfo
+ ### Description
+Return the contract data structure.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContractAddress | Address of contract |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| uint | GuardianshipIndex | Index of contract's Guardianship |
+| string | Name | Name of contract | 
+| address | NewAddress | Address of contract which has replaced the current contract |
+| bool | WriteValid | True when writes are allowed |
+| bool | GlobalReadValid | True when reads are allowed |
+| uint | State | TBD |
 
 ### Example
+*** TBD ***
 
-
-  function ReadContractInfo(address ContractAddress) public constant returns (
-## Read
+## VerifyContractSubGuardianshipList
  ### Description
+Internal function used to determine access writes based on sub-guardianship list.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContractID | Contract Address |
+| uint | Guardianship | Guardianship index of the potential sub-guardianship |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| bool | Valid | True if the sub-guardian is in the list |
 
 ### Example
 
 
-  function CreateContract(address ContractAddress) public
-## Read
+## VerifyContractAccess
  ### Description
+Returns the current Read and Write approved flags for the Contract and function being accessed by the user.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContractId | Address of the Contract |
+| address | FunctionAddress | Address of the Function |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| bool | ReadApproved | True when read is allowed |
+| bool | WriteApproved | True when write is allowed |
 
 ### Example
-
-
-  function VerifyContractSubGuardianshipList(address ContractId, uint Guardianship) public constant returns (bool Match)
-## Read
- ### Description
-
-### Input Parameters
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | | |
-
-### Return Values
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | |  |
-
-### Example
-
-
-  function VerifyContractAccess(address ContractId, address FunctionAddress) public constant returns (bool ReadApproved, bool WriteApproved)
-## Read
- ### Description
-
-### Input Parameters
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | | |
-
-### Return Values
-
-| Type | Name | Description |
-| ------ | ------- |------- |
-| | |  |
-
-### Example
-
+*** TBD ***
 
 
 # Contributor Management
-  function ReadGuardianshipContributor(address GuardianAddress, uint ListIndex) public constant returns (address RetContributorAddress)
-## Read
+## ReadGuardianshipContributor
  ### Description
+Returns the Contributor's address for the index into the Guardian's Contributor List.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | GuardianAddress | Address of Guardian |
+| uint | ListIndex |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| address | RetContributorAddress | Contributor's address |
 
 ### Example
 
 
-  function CreateContributor(address ContributorAddress, string Name, uint Limit, uint AccessGroup) public
-## Read
+## CreateContributor
  ### Description
+Creates a contributor, and assigns the Guardianship to the Guardian who called the function.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContributorAddress | Contributor's address |
+| string | Name | Contributor's name |
+|uint | Limit | Number of blocks which must occur between writes |
+| uint | AccessGroup | Access group number for function controls |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
+*** TBD ***
 
 ## WriteContributor
  ### Description
