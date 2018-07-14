@@ -257,87 +257,89 @@ Table of contents
 
 ### Example
 
-
-  function WriteContributor(address ContributorAddress, string Name, uint Limit, uint AccessGroup) public
-## Read
+## WriteContributor
  ### Description
+Allows a Guardian to change Contributor's data.  The Guardian must first user Create before calling this function.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContributorAddress | Address of contributor |
+| string | Name | Name of contributor |
+| uint | Limit | Number of blocks which must occur between writes |
+| uint | AccessGroup | Access Group for contract functions |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
+*** TBD ***
 
-
-  function ReadContributor(address ContributorAddress) public constant returns (
-            uint Guardianship, 
-            string Name, 
-            uint Limit, 
-            uint LastBlockNumber, 
-            uint AccessGroup)
-## Read
+## ReadContributor
  ### Description
+Return a contributor's data record.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContributorAddress | Contributor's address|
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| uint | Guardianship | Guardianship Index |
+| string | Name | Contributor's name | 
+| uint | Limit | Number of blocks which must pass between Contributor's writes | 
+| uint | LastBlockNumber | Last block number a write has occurred |
+| uint | AccessGroup | Group in which a Contributor belongs |
 
 ### Example
+`AccessRights.ReadContributor(ContributorA)`
 
 
-  function DeleteContributor(address ContributorAddress) public
-## Read
+## DeleteContributor
  ### Description
+Allows a Guardian to remove a Contributor from their Contributor list.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| address | ContributeAddress | Address of Contributor to be removed. |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
 
 
-  function UpdateContributorBlock() public
-## Read
+## UpdateContributorBlock
  ### Description
+Allows a user to update their current block number if they have limits applied to their account.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| NULL | NULL | NULL |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
-
+`AccessRights.UpdateContributorBlock({from:User,gas:4700000})`
 
 
 # Guardianship Voting
