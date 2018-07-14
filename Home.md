@@ -4,8 +4,8 @@ Table of contents
 <!--ts-->
    * [Installation](https://github.com/VerimatrixGen1/Veriteem/wiki#installation)
    * [Overview](https://github.com/VerimatrixGen1/Veriteem/wiki#overview)
-   * [Proof of Authority](https://github.com/VerimatrixGen1/Veriteem/wiki#access-control)
-   * [Access Control](https://github.com/VerimatrixGen1/Veriteem/wiki#access-control)
+   * [Proof of Authority](https://github.com/VerimatrixGen1/Veriteem/proof-of-authority)
+   * [Access Control](https://github.com/VerimatrixGen1/Veriteem/access-control)
 <!--te-->
 
 # Installation
