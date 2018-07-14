@@ -17,9 +17,9 @@ Table of contents
 
 
 # Overview
-The Compliance Ledger is an Ethereum Fork which provides a publicly readable ledger with multiple levels of write access with Proof of Authority consensus.  The ledger is managed by a group of Ledger Guardians, who provide the transaction processing, Proof of Authority consensus, and management of Smart Contracts running on the ledger.
+Veriteem is an Ethereum Fork which provides a publicly readable ledger with multiple levels of write access and Proof of Authority consensus.  The ledger is managed by a group of Ledger Guardians, who provide the transaction processing, Proof of Authority consensus, and management of Smart Contracts running on the ledger.
 
-The Compliance Ledger is used to provide device information from manufacturers and compliance organizations to network and ecosystem operators.  The information includes compliance status, firmware update links, operating instructions, and expected network behavior.  This information is provided in a machine readable interface for use by onboarding/installer tools, gateways, and backend systems.
+The [Veriteem Compliance Ledger](https://github.com/VerimatrixGen1/VeriteemComplianceLedger) is and application running on Veriteem used to provide device information from manufacturers and compliance organizations to network and ecosystem operators.  The information includes compliance status, firmware update links, operating instructions, and expected network behavior.  This information is provided in a machine readable interface for use by onboarding/installer tools, gateways, and backend systems.
 
 [[https://github.com/VerimatrixGen1/ComplianceLedger/blob/master/Wiki/Images/UseCases.png]]
 
