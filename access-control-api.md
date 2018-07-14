@@ -42,45 +42,43 @@ Table of contents
 
 
 # Guardianship
-  function InitGuardianship() public
-## Read
+## InitGuardianship
  ### Description
+Initialize the AccessRights contract.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| NULL | NULL | NULL |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
 
-
-  function WriteGuardianshipName (string Name) public
-## Read
+## WriteGuardianshipName
  ### Description
+Write the Guardianship name.
 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | | |
+| string | Name | Name to be written to the Guardianship |
 
 ### Return Values
 
 | Type | Name | Description |
 | ------ | ------- |------- |
-| | |  |
+| NULL | NULL | NULL |
 
 ### Example
 
 
-  function ReadGuardianship(address GuardianAddress) public constant returns (
 ## ReadGuardianship
  ### Description
 Read the Guardianship record for the address of one of the Guardian Administrators.
