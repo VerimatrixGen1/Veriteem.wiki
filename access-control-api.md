@@ -12,7 +12,7 @@ Table of contents
 * * [WriteContractSubGuardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#writecontractsubguardianship)
 * * [ReadContractSubGuardianship](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readcontractsubguardianship)
 * * [ReadContractInfo](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readcontractinfo)
-* * [VerifyContractSubGuardianshipList](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#verifycontractsubguardianshipList)
+* * [VerifyContractSubGuardianshipList](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#verifycontractsubguardianshiplist)
 * * [VerifyContractAccess](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#verifycontractaccess)
 * [Contributor Management](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#contributor-management)
 * * [ReadGuardianshipContributor](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api#readguardianshipcontributor)
