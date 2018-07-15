@@ -68,3 +68,15 @@ The second approach to updating a contract is for the Guardian to launch the new
 6. Enabled Read and Write access to the New Contract.
 
 Using this method, any access to the old contract by a user would result in an error.  The user would then read the upgrade address and target all new operations to the New Contract.
+
+## Death
+Veriteem is an immutable ledger, and thus data/contracts can not be deleted.  However, Read and Write can be disabled, along with no upgrade address.  This may be performed by the Guardian who controls the contract, or may be performed by Veriteem if the Guardianship is voted off the ledger by the majority of the other Guardians.
+
+# Special Note on Reading
+Though a Guardian may disable reading of a contract, the data is still present in the World State, and chain data.  A user may still be able to reconstruct the data which would have been performed by a Reading function.  
+
+The primary use of the Read Disable flag is to inform a user that the data in the contract may no longer be valid, and they should check for an upgraded contract.  
+
+Further, Veriteem does not verify the user's identity during a read operation, and thus a user may easily masqurade as another user.
+
+Read disable is not a security feature, but an ease of use feature.
