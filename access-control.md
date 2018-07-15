@@ -10,6 +10,7 @@ Table of contents
 <!--te-->
 
 # Overview
+[[https://github.com/VerimatrixGen1/Veriteem/blob/master/Wiki/Images/VeriteemFeatures.png]]
 
 # Actors
 | Actor | Description | Ledger rights |
