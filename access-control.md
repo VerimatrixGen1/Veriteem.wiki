@@ -40,3 +40,31 @@ The second modification is in the EVM call function, which is used to process us
 Once a destination contract and contributor have been verified to be under the same Guardianship, the requested functions access group is verified against the contributors access group.  Finally, the requested operation is checked against the contracts access rights set by the Guardian.  If the write is disabled, then the transaction will complete with an error passed back to the user.  If the read is disabled, the data returned will be null.
 
 # Contract Lifecycle Management
+A contract has four stages of its lifecycle: Creation, Operation, Upgrade, and Death.  The Guardian is the only user who may move a contract through the different stages.  During the operation stage, the Guardian may adjust the access rights for the contract and its functions.  Only Contributors may write to the contract, and all users may read from the contract.  (If the Guardian has not disabled reading).
+
+## Creation
+Creation is a two step process.  First, the contract is launch by the Guardian.  The EVM will call the Access Rights Contract Creation function.  Once the contract has been launched, the Guardian should then apply a name to the contract, and set the access rights.  If the contract requires different write access per function, they may write these restrictions.  This would also be the time for the Guardian to add contributors to their Guardianship.
+
+## Operation
+During the operation phase, the Guardian may update the access rights and name for the contract.  They may also adjust the function access groups.  Most important, at this point in the contracts lifecycle, Contributors may interact with the contract (Write and Read), and Public Readers may read the data for the contract.
+
+## Upgrade
+A contract contains both the code and accumulated data for a contract.  Thus, the Guardian has two choices when upgrading the contract.  They may disable writing to the old contract, yet leave read enabled.  This would be accomplished by the following steps:
+1. Launch New Contract
+2. Set the access for the New Contract to Write enabled, and Read enabled.
+3. Write New Contract address to Old Contract's upgrade address field.
+4. Disable Write access to the old contract.
+
+Using this process, if a Contributor attempts to write to the old contract, they will receive an error.  They would then read the old contracts upgrade address, and resubmit the write to the new address.
+
+If a user is only doing Read transactions, then they will need to monitor the Upgrade address.  If the address is set, they will then need to read the Read enabled flag for the old contract.  If Read is enabled, then they would issue the Read request first to the old contract.  If no answer is provided, they would then perform the Read to the new contract.
+
+The second approach to updating a contract is for the Guardian to launch the new contract, move the data, and disable access to the old contract.
+1. Launch New Contract
+2. Disable Write access to Old Contract
+3. Move data from Old Contract to New Contract.
+4. Write the address of the New Contract to the Old Contract's update address.
+5. Disable Read access to the Old Contract
+6. Enabled Read and Write access to the New Contract.
+
+Using this method, any access to the old contract by a user would result in an error.  The user would then read the upgrade address and target all new operations to the New Contract.
