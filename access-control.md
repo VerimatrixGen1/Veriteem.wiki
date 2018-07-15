@@ -7,6 +7,7 @@ Table of contents
    * [Access Control](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control#accesscontrol)
    * [Contract Lifecycle Management](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control#contractlifecyclemanagment)
    * [API](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-api)
+   * [Data Objects](https://github.com/VerimatrixGen1/Veriteem/wiki/access-control-data-objects)
 <!--te-->
 
 # Overview
