@@ -10,7 +10,7 @@ Table of contents
 <!--te-->
 
 # Overview
-[[https://github.com/VerimatrixGen1/Veriteem/blob/master/Wiki/Images/VeriteemFeatures.png]]
+[[https://github.com/VerimatrixGen1/Veriteem/blob/master/Wiki/Images/GuardinshipBlockDiagram.png]]
 
 # Actors
 | Actor | Description | Ledger rights |
