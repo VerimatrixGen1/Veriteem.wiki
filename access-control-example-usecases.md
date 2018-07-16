@@ -1,8 +1,8 @@
 # Vote for a new Guardianship
 * `VeriteemAttach.py -t`
 * `loadScript("LoadAccessRights.js")`
-* `Guardian = "0xXXXXX"
-* `NewGaurdian = "0xXXXXX"
+* `Guardian = "0xXXXXX"`
+* `NewGaurdian = "0xXXXXX"`
 * `AccessRights.GuardianshipVote(NewGuardian,true,{from:Guardian,gas:470000})`
 * `AccessRights.GuardianshipVoteStates(NewGuardian)`
 * * This function returns [A, B, C, D]. A is the number of vote for adding NewGuardian.  B is the number of votes against adding NewGaurdian.  C is the number of votes to remove NewGuardian, and D is the number of votes against removing NewGuardian.`
