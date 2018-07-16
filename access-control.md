@@ -49,7 +49,10 @@ Creation is a two step process.  First, the contract is launch by the Guardian. 
 During the operation phase, the Guardian may update the access rights and name for the contract.  They may also adjust the function access groups.  Most important, at this point in the contracts lifecycle, Contributors may interact with the contract (Write and Read), and Public Readers may read the data for the contract.
 
 ## Upgrade
-A contract contains both the code and accumulated data for a contract.  Thus, the Guardian has two choices when upgrading the contract.  They may disable writing to the old contract, yet leave read enabled.  This would be accomplished by the following steps:
+A contract contains both the code and accumulated data for a contract.  Thus, the Guardian has two choices when upgrading the contract.  They may disable writing to the old contract, yet leave read enabled.  
+[[https://github.com/VerimatrixGen1/Veriteem/blob/master/Wiki/Images/Contract%20Updated%20Old%20data%20maintained.png]]
+
+This would be accomplished by the following steps:
 1. Launch New Contract
 2. Set the access for the New Contract to Write enabled, and Read enabled.
 3. Write New Contract address to Old Contract's upgrade address field.
@@ -60,6 +63,8 @@ Using this process, if a Contributor attempts to write to the old contract, they
 If a user is only doing Read transactions, then they will need to monitor the Upgrade address.  If the address is set, they will then need to read the Read enabled flag for the old contract.  If Read is enabled, then they would issue the Read request first to the old contract.  If no answer is provided, they would then perform the Read to the new contract.
 
 The second approach to updating a contract is for the Guardian to launch the new contract, move the data, and disable access to the old contract.
+[[https://github.com/VerimatrixGen1/Veriteem/blob/master/Wiki/Images/Contract%20Updated%20Old%20data%20moved.png]]
+
 1. Launch New Contract
 2. Disable Write access to Old Contract
 3. Move data from Old Contract to New Contract.
