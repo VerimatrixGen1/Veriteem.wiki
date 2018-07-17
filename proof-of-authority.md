@@ -95,4 +95,5 @@ clique.propose(AdminA, true)
 ```
 
 # Links
+* [Clique PoA protocol & Rinkeby PoA testnet #225](https://github.com/ethereum/EIPs/issues/225)
 * [PBFT vs Proof-of-Authority: Applying the CAP Theorem to Permissioned Blockchain](https://eprints.soton.ac.uk/415083/2/itasec18_main.pdf)
