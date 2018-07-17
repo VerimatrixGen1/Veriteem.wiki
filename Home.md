@@ -26,6 +26,45 @@ VeriteemAttach.py
 
 Detailed installation and troubleshooting guides may be found [here](https://github.com/VerimatrixGen1/Veriteem/wiki/Detailed-Installation-and-Troubleshooting)
 
+# Operation
+## Command line interface
+The Veriteem command line interface can be started with the following command:
+```
+Veriteem.py
+```
+
+## Stopping Node
+Veriteem runs in the background, and thus exiting the command line interface will not halt the node's operation.  In order to halt the node, from any location type:
+```
+VeriteemConfig.py -s
+```
+
+## Restart Node
+The Veriteem node will automatically start at the end of the installation process.  However, the default installation will not automatically start after a reboot.  From any location, type the following command to restart Veriteem:
+```
+VeriteemConfig.py -r
+```
+
+# Validation
+Once a Veriteem node has been installed, the user should perform the following basic checks that their node is connected to the ledger, and is in sync with the network.
+
+## Verify BlockNumber
+* Retreive Block Number from [Veriteem Dashboard](http://www.veriteem.complianceblockchain.org/Veriteem/Dashboard)
+* Launch Veriteem Compliance Ledger command line interface
+```
+VeriteemCL.py
+```
+* Verify Block Number is equal to the current network block number.
+```
+eth.blockNumber
+```
+* Verify there is at least 1 peer
+```
+admin.peers.length
+```
+
+If the block number and peer length does not met the expected values, then the node is not fully connected to the Veriteem Network.  Click here for a [Veriteem Troubleshooting guide](https://github.com/VerimatrixGen1/Veriteem/wiki/Detailed-Installation-and-Troubleshooting)
+
 # Overview
 Veriteem is an Ethereum Fork which provides a publicly readable ledger with multiple levels of write access and Proof of Authority consensus.  The ledger is managed by a group of Ledger Guardians, who provide the transaction processing, Proof of Authority consensus, and management of Smart Contracts running on the ledger.  Veriteem also provide contract lifecycle support to help monitor the contracts running on the ledger, along with methods to improve contract upgrades.
 
