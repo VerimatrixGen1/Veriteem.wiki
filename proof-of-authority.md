@@ -10,8 +10,27 @@ As there is no problem to solve to close a block, there is also no rewards issue
 Though it is possible to decrease the block time, Veriteem has opted to leave the block time to 15 seconds in an effort to reduce the overall chain data size.  The initial application is the Veriteem Compliance Ledger, which does not require high transaction rates.
 
 # APIs
+## getSigners
+ ### Description
+Return the current list of Guardians.
 
-*** TBD ***
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| Null | Null |  |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address[] | Guardian List | List of Guardian address |
+
+### Example
+```
+clique.getSigners()
+["0x6270d0914e22fa7f8fb48942b8b3c663f412b2e8", "0x7c9928d49bb248706c0bb6b566a26f57a19f1fa1"]
+```
 
 # Links
 *** TBD ***
