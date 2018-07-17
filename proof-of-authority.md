@@ -32,5 +32,67 @@ clique.getSigners()
 ["0x6270d0914e22fa7f8fb48942b8b3c663f412b2e8", "0x7c9928d49bb248706c0bb6b566a26f57a19f1fa1"]
 ```
 
+## getSnapshot
+ ### Description
+Return the recent block signers, along with the list of Guardians.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| Null | Null |  |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| hash | hash | Current Block hash |
+| uint | number | Current block number |
+| [uint, address][] | Recent signers | Block number and signer for the last several blocks |
+| address[] | Signers | list of Guardian accounts |
+| address[] | tally | Current voting status |
+| address[] | votes | list of current votes |
+
+### Example
+```
+clique.getSnapshot()
+{
+  hash: "0xfbd82c9762c8470556908021296a0ca81597ccf11abebcc4bdf32c2179f92eed",
+  number: 63828,
+  recents: {
+    63827: "0x7c9928d49bb248706c0bb6b566a26f57a19f1fa1",
+    63828: "0x6270d0914e22fa7f8fb48942b8b3c663f412b2e8"
+  },
+  signers: {
+    0x6270d0914e22fa7f8fb48942b8b3c663f412b2e8: {},
+    0x7c9928d49bb248706c0bb6b566a26f57a19f1fa1: {}
+  },
+  tally: {},
+  votes: []
+}
+```
+
+## propose
+ ### Description
+Method for a Guardian to vote for the addition or removal of a new Guardian.
+
+### Input Parameters
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| address | NewGuardian | Address of new Guardian to be added or removed |
+| bool | Add | true = add, false = remove |
+
+### Return Values
+
+| Type | Name | Description |
+| ------ | ------- |------- |
+| Null | Null | |
+
+### Example
+```
+clique.propose(AdminA, true)
+```
+
 # Links
-*** TBD ***
+* [PBFT vs Proof-of-Authority: Applying the CAP Theorem to Permissioned Blockchain](https://eprints.soton.ac.uk/415083/2/itasec18_main.pdf)
