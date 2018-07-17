@@ -15,6 +15,11 @@ Installing Veriteem Compliance Ledger is a two step process:
 * `pip3 install veriteem`
 * `VeriteemConfig.py`
 
+```
+pip3 install veriteem
+VeriteemConfig.py
+```
+
 * Click here for instructions on installing pip3
 
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
