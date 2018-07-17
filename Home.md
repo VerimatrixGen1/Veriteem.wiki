@@ -12,18 +12,17 @@ Table of contents
 Veriteem Compliance Ledger is an application which runs on top of Veriteem.  Currently, only **Linux Ubuntu 16.04LTS** is supported.  However, the Veriteem is deployed and accessed with Python3, and thus Windows and MacOS may be supported in the near future.
 
 Installing Veriteem Compliance Ledger is a two step process:
-* `pip3 install veriteem`
-* `VeriteemConfig.py`
-
 ```
 pip3 install veriteem
 VeriteemConfig.py
 ```
 
-* Click here for instructions on installing pip3
+* Click here for instructions on [installing pip3](https://github.com/VerimatrixGen1/Veriteem/wiki/Detailed-Installation-and-Troubleshooting#installing-pip3)
 
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
-* VeriteemAttach.py
+```
+VeriteemAttach.py
+```
 
 Detailed installation and troubleshooting guides may be found [here](https://github.com/VerimatrixGen1/Veriteem/wiki/Detailed-Installation-and-Troubleshooting)
 
