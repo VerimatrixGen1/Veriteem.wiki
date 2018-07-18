@@ -56,3 +56,20 @@ Import items to see are:
 * Imported new block headers
 * Imported new block receipts
 * Non-Guardian nodes will see "Block sealing failed err=unauthorized" as only Guardians may close blocks.
+
+# Unable to launch contract
+* Only Guardian accounts may launch a contract.  There are two lists of Guardians: clique (Proof of Authority) and AccessRights (Rights management contract).
+* Verify account being used to launch contract is in the AccessRights Guardianship list.
+* Capture log while attempting to launch contract
+* Verify contract has not already been launched.
+
+# Unable to write to contract
+* Contracts are owned by Guardians, and only their Contributors are allowed to write into the contract.  Further, a contributor account may only be owned by a single Guardian.  If an entity needs to contrbute to multiple Guardianships, they must use two different accounts.
+* Read Guardianship for target conract.
+* Read Guardianship for Contributor account.
+* If both the contract and Contributor have the same Guardianship, then access rights to the contract should be checked.  The Guardian may have disabled writing if they have halted the contract, or they have issued an update.
+* When all else fails, start a log an reissue the command.
+* The following is an example of a successful write
+* The following is an example of a rejected write
+
+# Unable to read from contract
