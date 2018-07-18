@@ -73,3 +73,10 @@ Import items to see are:
 * The following is an example of a rejected write
 
 # Unable to read from contract
+
+# VeriteemCL.py or Veriteem.py: Unable to attach to remote geth
+* Veriteem agent must be running in the background.  By default Veriteem does not auto start when a node us rebooted.
+* To restart Veriteem:
+```
+VeriteemConfig.py -r
+```
