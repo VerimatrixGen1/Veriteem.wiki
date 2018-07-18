@@ -18,6 +18,10 @@ Contract State is 1
 
 # Guardian
 ## Launch Contract
+* It is highly recommended that contracts are launched with a script, which saves the contract address to a file.  The saved address could then be referenced by a load contract script.
+* [Launch Contract Example](www.tbd.com)
+* [Saved Address Example File](https://github.com/VerimatrixGen1/Veriteem/blob/master/src/veriteem/scripts/AccessRightsAddress.js)
+* [Load Contract Example](https://github.com/VerimatrixGen1/Veriteem/blob/master/src/veriteem/scripts/LoadAccessRights.js)
 
 ## Write Contract info and restrictions
 ```
