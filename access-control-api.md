@@ -476,7 +476,10 @@ Write the Guardianship name.
 | NULL | NULL | NULL |
 
 ### Example
-
+```
+personal.unlockAccount(eth.accounts[1])
+AccessRights.WriteGuardianshipName('Name to be written',{from:eth.accounts[1],gas:470000})
+```
 
 ## ReadGuardianship
  ### Description
