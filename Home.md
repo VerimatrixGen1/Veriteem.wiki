@@ -21,7 +21,7 @@ VeriteemConfig.py
 
 The Veriteem Compliance Ledger may be accessed through the Veriteem command line interface:
 ```
-VeriteemAttach.py
+Veriteem.py
 ```
 
 Detailed installation and troubleshooting guides may be found [here](https://github.com/VerimatrixGen1/Veriteem/wiki/Detailed-Installation-and-Troubleshooting)
@@ -52,7 +52,7 @@ Once a Veriteem node has been installed, the user should perform the following b
 * Retreive Block Number from [Veriteem Dashboard](http://www.veriteem.complianceblockchain.org/Veriteem/Dashboard)
 * Launch Veriteem Compliance Ledger command line interface
 ```
-VeriteemCL.py
+Veriteem.py
 ```
 * Verify Block Number is equal to the current network block number.
 ```
