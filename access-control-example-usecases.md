@@ -37,4 +37,12 @@ AccessRights.WriteContractInfo(ContractAddress, ContractName, NewAddress, WriteE
 ## Add a function to a group
 
 ## Add Contributor
+* Contributors are user accounts, which are added to the Guardian's Contributor list.  It is highly recommended that a human readable name is associated with all contributors.  Further, the identity of the contributor should be verified as a contributors actions on the ledger will reflect upon the reputation of the Guardianship.  If a contributor misuses the ledger, other Guardians may request their write access be removed.  If the Guardianship does not take action, the other Guardians may vote to remove the Guardianship of the bad acting contributor.
+```
+Address = "0xXXXXXX"
+Name = "Test"
+Limit = 0
+AccessGroup = 0xffff
+AccessRights.CreateContributor(Address, Name, Limit, {from:eth.accounts[0], gas:470000})
+```
 
