@@ -1,5 +1,5 @@
 # Installing Ubunutu using Vagrant
-[Download Vagrant](https://www.vagrantup.com/downloads.html)
+[Download Vagrant and install vagrant](https://www.vagrantup.com/downloads.html)
 ```
 vagrant init ubuntu/trusty64
 vagrant up
