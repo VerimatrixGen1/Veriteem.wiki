@@ -74,14 +74,15 @@ clique.getSnapshot()
 
 ## propose
  ### Description
-Method for a Guardian to vote for the addition or removal of a new Guardian.
-
+Method for a Guardian to propose the addition or removal of a new Guardian.
+Note: most guardians need to propose in order for the proposed to become a guardian AND most guardian need to ALSO vote for the prosed to enable guardianship in access rights contract. 
 ### Input Parameters
 
 | Type | Name | Description |
 | ------ | ------- |------- |
 | address | NewGuardian | Address of new Guardian to be added or removed |
 | bool | Add | true = add, false = remove |
+
 
 ### Return Values
 
