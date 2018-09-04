@@ -427,6 +427,8 @@ Returns the statistics for the add and remove votes.
  ### Description
 Function used for a Guardian to vote for the addition or removal of another Guardian.  The majority vote is checked at the end of each vote, and once a majority has approved the addition or removal, the Guardianship is updated.  It should be noted that the votes are not cleared.
 
+Note: most guardians need to propose in order for the proposed to become a guardian AND most guardian need to ALSO vote for the prosed to enable guardianship in access rights contract.
+
 ### Input Parameters
 
 | Type | Name | Description |
