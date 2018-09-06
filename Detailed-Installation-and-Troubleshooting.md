@@ -1,6 +1,7 @@
 # Installing Ubunutu using Vagrant
 Prerequisites for Windows: Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
-[Download Vagrant and install vagrant](https://www.vagrantup.com/downloads.html)
+
+Vagrant install: [Download Vagrant and install vagrant](https://www.vagrantup.com/downloads.html)
 ```
 vagrant init ubuntu/xenial64
 vagrant up
