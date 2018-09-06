@@ -1,5 +1,5 @@
-#Prerequisites for Windows
-Install [VirtualBox] (https://www.virtualbox.org/wiki/Downloads) 
+# Prerequisites for Windows
+Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
 
 # Installing Ubunutu using Vagrant
 [Download Vagrant and install vagrant](https://www.vagrantup.com/downloads.html)
