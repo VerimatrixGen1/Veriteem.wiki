@@ -1,5 +1,6 @@
 # Installing Ubuntu using Vagrant for Windows
 Prerequisites for Windows: Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
 Enable [Hyper-V and Virtualization](https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/): 
 
 Vagrant Install: [Download Vagrant and install vagrant](https://www.vagrantup.com/downloads.html)
