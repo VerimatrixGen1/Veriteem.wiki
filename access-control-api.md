@@ -313,7 +313,10 @@ Creates a contributor, and assigns the Guardianship to the Guardian who called t
 | NULL | NULL | NULL |
 
 ### Example
-*** TBD ***
+```
+AccessRights.CreateContributor("0xXXXXXXX","Test",0,0xffff,{from:coinbase,gas:4700000})
+```
+
 
 ## WriteContributor
  ### Description
